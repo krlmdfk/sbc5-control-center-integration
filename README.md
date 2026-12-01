@@ -31,7 +31,7 @@
 >
 > **Wymagana jest aplikacja/runtime SBC5 Control Center.** To repozytorium zawiera wyłącznie integrację Home Assistant. Aplikacja/runtime dostarcza telemetrię hosta Raspberry Pi 5 i usługi sterujące wykorzystywane przez integrację.
 
-**Version 3.3.6 · HACS-ready · Home Assistant ≥ 2026.10.1 · Apache-2.0**
+**Version 3.3.7 · HACS-ready · Home Assistant ≥ 2026.10.1 · Apache-2.0**
 
 **English** · [Polski](#polski)
 
@@ -57,7 +57,7 @@ SBC5 Control Center Integration exposes SBC5 data and control state as native Ho
 
 ### Current release
 
-Usprawniona kwalifikacja stanu ustalonego i diagnostyka nasycenia Adaptive Trim.
+Improved HA restart recovery and YAML dashboard synchronization, added Adaptive Curve Observe and enhanced AI Medium/High diagnostics. Existing cooling safety limits remain unchanged.
 
 ### Architecture
 
@@ -136,7 +136,7 @@ SBC5 Control Center Integration udostępnia dane i stan sterowania SBC5 jako nat
 
 ### Aktualne wydanie
 
-Usprawniona kwalifikacja stanu ustalonego i diagnostyka nasycenia Adaptive Trim.
+Usprawniono obsługę restartów HA i synchronizację karty YAML, dodano Adaptive Curve Observe oraz rozszerzono diagnostykę AI Medium/High. Zachowano dotychczasowe zabezpieczenia chłodzenia.
 
 ### Architektura
 
