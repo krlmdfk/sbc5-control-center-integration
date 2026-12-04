@@ -14,7 +14,7 @@
 
 Native Home Assistant companion integration for **SBC5 Control Center** on Raspberry Pi 5.
 
-**Version:** 3.3.7
+**Version:** 3.3.8
 
 **Home Assistant:** >= 2026.10.1
 
@@ -24,7 +24,7 @@ The App provides Raspberry Pi 5 host telemetry and control services. This HACS i
 
 For the **complete SBC5 Lovelace dashboard**, also install through HACS: **Mushroom**, **card-mod**, and **ApexCharts Card**. The native integration itself can operate without these frontend cards.
 
-Improved HA restart recovery and YAML dashboard synchronization, added Adaptive Curve Observe and enhanced AI Medium/High diagnostics. Existing cooling safety limits remain unchanged.
+Fixed dashboard readability, card contrast and chart colors in light and dark Home Assistant themes.
 
 **[Open the required SBC5 Control Center App →](https://github.com/krlmdfk/sbc5-control-center)**
 
@@ -34,7 +34,7 @@ Improved HA restart recovery and YAML dashboard synchronization, added Adaptive 
 
 Natywna integracja towarzysząca Home Assistant dla **SBC5 Control Center** na Raspberry Pi 5.
 
-**Wersja:** 3.3.7
+**Wersja:** 3.3.8
 
 **Home Assistant:** >= 2026.10.1
 
@@ -44,6 +44,6 @@ Aplikacja dostarcza telemetrię hosta Raspberry Pi 5 oraz usługi sterujące. In
 
 Dla **kompletnego dashboardu Lovelace SBC5** zainstaluj również przez HACS: **Mushroom**, **card-mod** i **ApexCharts Card**. Sama natywna integracja może działać bez tych kart frontendowych.
 
-Usprawniono obsługę restartów HA i synchronizację karty YAML, dodano Adaptive Curve Observe oraz rozszerzono diagnostykę AI Medium/High. Zachowano dotychczasowe zabezpieczenia chłodzenia.
+Poprawiono czytelność dashboardu, kontrast kafelków oraz kolorystykę wykresów w jasnym i ciemnym motywie Home Assistant.
 
 **[Otwórz wymaganą aplikację SBC5 Control Center →](https://github.com/krlmdfk/sbc5-control-center)**
