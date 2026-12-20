@@ -1,3 +1,11 @@
+# SBC5 Control Center Integration
+
+[App and HACS release notes](RELEASE_NOTES.md) · [Informacje o wydaniach aplikacji i HACS](RELEASE_NOTES.md)
+
+This archive covers releases through 3.2.0. New entries appear in the shared history linked above.
+
+To archiwum obejmuje wydania do 3.2.0. Nowsze wpisy znajdziesz we wspólnej historii powyżej.
+
 ## 3.2.0 — 2026-11-08
 
 ### English
