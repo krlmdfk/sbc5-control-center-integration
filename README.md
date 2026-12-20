@@ -57,9 +57,9 @@ SBC5 Control Center Integration exposes SBC5 data and control state as native Ho
 
 ### Current release
 
-Added fan RPM and power logs, time at the trim limit and AI learning diagnostics.
+**3.3.11 Field-test:** the companion App correlates fan RPM, PWM and power in logs, reports time at the Adaptive Trim limit every 30 minutes, and distinguishes instantaneous and average temperature learning blockers. Existing integration entities and fan settings remain unchanged.
 
-[App and HACS release notes](https://github.com/krlmdfk/sbc5-control-center-integration/blob/main/RELEASE_NOTES.md) · [Stable releases](https://github.com/krlmdfk/sbc5-control-center-integration/releases/latest)
+[App and HACS release notes](https://github.com/krlmdfk/sbc5-control-center/blob/main/RELEASE_NOTES.md) · [Stable releases](https://github.com/krlmdfk/sbc5-control-center-integration/releases/latest)
 
 Install the matching App version first. The App records fan speed, PWM, power and AI learning checks in its log. HACS manages the Home Assistant integration and its existing entities.
 
@@ -140,9 +140,9 @@ SBC5 Control Center Integration udostępnia dane i stan sterowania SBC5 jako nat
 
 ### Aktualne wydanie
 
-Dodano logi obrotów i mocy, czas na limicie korekty i diagnostykę uczenia AI.
+**3.3.11 Field-test:** aplikacja łączy RPM, PWM i moc w logach, raportuje co 30 minut czas na limicie Adaptive Trim oraz rozróżnia blokady uczenia wynikające z temperatury chwilowej i średniej. Dotychczasowe encje integracji i ustawienia wentylatora pozostają bez zmian.
 
-[Informacje o wydaniach aplikacji i HACS](https://github.com/krlmdfk/sbc5-control-center-integration/blob/main/RELEASE_NOTES.md) · [Wersje stabilne](https://github.com/krlmdfk/sbc5-control-center-integration/releases/latest)
+[Informacje o wydaniach aplikacji i HACS](https://github.com/krlmdfk/sbc5-control-center/blob/main/RELEASE_NOTES.md) · [Wersje stabilne](https://github.com/krlmdfk/sbc5-control-center-integration/releases/latest)
 
 Najpierw zainstaluj zgodną wersję aplikacji. W jej logu znajdziesz obroty, PWM, moc i przyczyny wstrzymania uczenia AI. HACS zarządza integracją Home Assistant i jej dotychczasowymi encjami.
 
