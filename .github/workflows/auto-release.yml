@@ -24,7 +24,7 @@ jobs:
         run: |
           version=$(python -c 'import json; print(json.load(open("custom_components/sbc5_control_center/manifest.json"))["version"])')
           echo "version=$version" >> "$GITHUB_OUTPUT"
-          test -f "RELEASE_NOTES_${version}.md"
+          test -s RELEASE_NOTES.md
           # 3.2.1+ is coordinated by the main App release workflow.
           # Never auto-publish a STABLE HACS release before its App counterpart.
           if [ "$version" != "3.2.0" ]; then
@@ -46,4 +46,6 @@ jobs:
             git tag -a "$VERSION" -m "SBC5 Control Center Integration $VERSION"
             git push origin "$VERSION"
           fi
-          gh release create "$VERSION" --verify-tag --title "SBC5 Control Center Integration $VERSION" --notes-file "RELEASE_NOTES_${VERSION}.md"
+          awk -v heading="## $VERSION" '/^## / { if (emit) exit; emit = ($0 == heading) } emit' RELEASE_NOTES.md > "$RUNNER_TEMP/RELEASE_NOTES.md"
+          test -s "$RUNNER_TEMP/RELEASE_NOTES.md"
+          gh release create "$VERSION" --verify-tag --title "SBC5 Control Center Integration $VERSION" --notes-file "$RUNNER_TEMP/RELEASE_NOTES.md"

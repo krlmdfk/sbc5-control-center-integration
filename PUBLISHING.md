@@ -1,33 +1,19 @@
-# Publishing SBC5 Control Center Integration
+# Publishing the HACS integration / Publikacja integracji HACS
 
-Repository: `https://github.com/krlmdfk/sbc5-control-center-integration`
+[Shared release notes / Wspólna historia wydań](RELEASE_NOTES.md) · [App workflow / Procedura wydania](https://github.com/krlmdfk/sbc5-control-center/blob/main/docs/RELEASE_AUTOMATION.md)
 
-## GitHub repository settings
+## English
 
-**Visibility:** Public
+The App repository maintains the bilingual release history. Its release workflow synchronizes the integration, copies the history and checks the files byte for byte. HACS, Hassfest and syntax checks precede publication.
 
-**Description:**
+Both GitHub Releases use the same current entry. The HACS tag must match the version in `custom_components/sbc5_control_center/manifest.json`. The installation asset is `SBC5_Control_Center_Integration.zip`.
 
-`Native Home Assistant integration for SBC5 Control Center on Raspberry Pi 5.`
+Correct descriptions in the App history first. Synchronize the same copy here and update both descriptions together. Keep the published assets, tags and release channel unchanged.
 
-**Topics:**
+## Polski
 
-`home-assistant`, `hacs`, `raspberry-pi-5`, `custom-integration`, `monitoring`, `cooling`, `sbc5`
+Repozytorium aplikacji zawiera wspólną historię wydań po angielsku i polsku. Proces wydania synchronizuje integrację, kopiuje historię i porównuje pliki bajt po bajcie. Przed publikacją wykonywane są testy HACS, Hassfest i składni.
 
-Issues should remain enabled.
+Obie strony wydania korzystają z tego samego bieżącego wpisu. Tag HACS musi odpowiadać wersji w `custom_components/sbc5_control_center/manifest.json`. Paczka instalacyjna to `SBC5_Control_Center_Integration.zip`.
 
-## First publication — 2.8.25
-
-1. Publish the prepared repository contents to branch `main`.
-2. Open **Actions** and wait for **HACS**, **Hassfest** and **Syntax** to finish.
-3. Fix any validation error before creating the release.
-4. Open **Releases → Draft a new release**.
-5. Create tag `2.8.25` from `main`.
-6. Release title: `SBC5 Control Center Integration 2.8.25`.
-7. Use `RELEASE_NOTES_2.8.25.md` as the release description.
-8. Publish the release.
-9. Add the repository to HACS as **Custom repositories → Integration** and test installation/update.
-
-## Version rule
-
-When a GitHub Release is used, its tag should match the `version` field in `custom_components/sbc5_control_center/manifest.json`.
+Opis popraw najpierw w historii aplikacji. Zsynchronizuj plik z tym repozytorium i uaktualnij obie strony wydania. Zachowaj opublikowane paczki, tagi i kanał wydania.
