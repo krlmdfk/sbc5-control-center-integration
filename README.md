@@ -31,7 +31,7 @@
 >
 > Najpierw zainstaluj i uruchom [aplikację SBC5 Control Center](https://github.com/krlmdfk/sbc5-control-center). W HACS wybierz tę samą wersję.
 
-**Version 3.3.12 · Field-test · HACS-ready · Home Assistant ≥ 2026.10.1 · Apache-2.0**
+**Version 3.3.13 · Stable · HACS-ready · Home Assistant ≥ 2026.10.1 · Apache-2.0**
 
 **English** · [Polski](#polski)
 
@@ -57,7 +57,7 @@ Track CPU temperature, fan speed (RPM), PWM and power as Home Assistant entities
 
 ### Current release
 
-[Changes and upgrade steps for 3.3.12](https://github.com/krlmdfk/sbc5-control-center-integration/releases/tag/3.3.12) · [Shared release history](https://github.com/krlmdfk/sbc5-control-center/blob/main/RELEASE_NOTES.md) · [Stable release](https://github.com/krlmdfk/sbc5-control-center-integration/releases/latest)
+[Changes and upgrade steps for 3.3.13](https://github.com/krlmdfk/sbc5-control-center-integration/releases/tag/3.3.13) · [Shared release history](https://github.com/krlmdfk/sbc5-control-center/blob/main/RELEASE_NOTES.md) · [Stable release](https://github.com/krlmdfk/sbc5-control-center-integration/releases/latest)
 
 ### Requirements
 
@@ -119,7 +119,7 @@ Integracja udostępnia temperaturę CPU, obroty wentylatora (RPM), sygnał PWM i
 
 ### Aktualne wydanie
 
-[Zmiany i aktualizacja do wersji 3.3.12](https://github.com/krlmdfk/sbc5-control-center-integration/releases/tag/3.3.12) · [Wspólna historia wydań](https://github.com/krlmdfk/sbc5-control-center/blob/main/RELEASE_NOTES.md) · [Wersja stabilna](https://github.com/krlmdfk/sbc5-control-center-integration/releases/latest)
+[Zmiany i aktualizacja do wersji 3.3.13](https://github.com/krlmdfk/sbc5-control-center-integration/releases/tag/3.3.13) · [Wspólna historia wydań](https://github.com/krlmdfk/sbc5-control-center/blob/main/RELEASE_NOTES.md) · [Wersja stabilna](https://github.com/krlmdfk/sbc5-control-center-integration/releases/latest)
 
 ### Wymagania
 

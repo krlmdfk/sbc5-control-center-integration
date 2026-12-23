@@ -2,7 +2,7 @@
 
 [![SBC5 Control Center App](https://raw.githubusercontent.com/krlmdfk/sbc5-control-center/main/branding/icon-256.png)](https://github.com/krlmdfk/sbc5-control-center)
 
-**3.3.12 · Field-test · Home Assistant Core ≥ 2026.10.1**
+**3.3.13 · Stable · Home Assistant Core ≥ 2026.10.1**
 
 ## English
 
@@ -12,7 +12,7 @@ Install and start the [SBC5 Control Center app](https://github.com/krlmdfk/sbc5-
 
 The full SBC5 dashboard also uses **Mushroom**, **card-mod** and **ApexCharts Card**. These cards are optional for the sensors.
 
-[Changes and upgrade steps for 3.3.12](https://github.com/krlmdfk/sbc5-control-center-integration/releases/tag/3.3.12) · [Shared release history](https://github.com/krlmdfk/sbc5-control-center/blob/main/RELEASE_NOTES.md) · [Stable release](https://github.com/krlmdfk/sbc5-control-center-integration/releases/latest)
+[Changes and upgrade steps for 3.3.13](https://github.com/krlmdfk/sbc5-control-center-integration/releases/tag/3.3.13) · [Shared release history](https://github.com/krlmdfk/sbc5-control-center/blob/main/RELEASE_NOTES.md) · [Stable release](https://github.com/krlmdfk/sbc5-control-center-integration/releases/latest)
 
 ## Polski
 
@@ -22,4 +22,4 @@ Najpierw zainstaluj i uruchom [aplikację SBC5 Control Center](https://github.co
 
 Pełny panel SBC5 korzysta też z kart **Mushroom**, **card-mod** i **ApexCharts Card**. Same czujniki działają bez tych dodatków.
 
-[Zmiany i aktualizacja do wersji 3.3.12](https://github.com/krlmdfk/sbc5-control-center-integration/releases/tag/3.3.12) · [Wspólna historia wydań](https://github.com/krlmdfk/sbc5-control-center/blob/main/RELEASE_NOTES.md) · [Wersja stabilna](https://github.com/krlmdfk/sbc5-control-center-integration/releases/latest)
+[Zmiany i aktualizacja do wersji 3.3.13](https://github.com/krlmdfk/sbc5-control-center-integration/releases/tag/3.3.13) · [Wspólna historia wydań](https://github.com/krlmdfk/sbc5-control-center/blob/main/RELEASE_NOTES.md) · [Wersja stabilna](https://github.com/krlmdfk/sbc5-control-center-integration/releases/latest)
